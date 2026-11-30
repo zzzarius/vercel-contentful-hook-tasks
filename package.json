@@ -16,6 +16,6 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
-    "@vercel/node": "^32.0.0"
+    "@vercel/node": "^34.0.0"
   }
 }
