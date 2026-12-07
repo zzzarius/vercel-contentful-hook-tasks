@@ -15,7 +15,7 @@
     "contentful-management": "^12.21.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@vercel/node": "^36.0.0"
   }
 }
